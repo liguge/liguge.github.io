@@ -231,7 +231,7 @@ Download Chinese Resume: [Link](https://liguge.github.io/assets/pdf/ChaoHE_CV_C.
       <summary class="paper-btn">BibTeX</summary>
       <pre>@article{he2024interpretable,
       title={Interpretable modulated differentiable STFT and physics-informed balanced spectrum metric for freight train wheelset bearing cross-machine transfer fault diagnosis under speed fluctuations},
-      author={He, Chao and Shi, Hongmei and Li, Ruixin and Li, Jianbo and ***},
+      author={He, Chao and Shi, Hongmei and Li, Ruixin and Li, Jianbo and Yu, Zujun},
       journal={Advanced Engineering Informatics},
       volume={62},
       pages={102568},
@@ -256,7 +256,7 @@ Download Chinese Resume: [Link](https://liguge.github.io/assets/pdf/ChaoHE_CV_C.
       <summary class="paper-btn">BibTeX</summary>
       <pre>@article{he2026prior,
       title={Prior knowledge-embedded first-layer interpretable paradigm for rail transit vehicle human-computer collaboration fault monitoring},
-      author={He, Chao and Shi, Hongmei and Liao, Jing-Xiao and Liu, Qiuhai and Li, Jianbo and ***},
+      author={He, Chao and Shi, Hongmei and Liao, Jing-Xiao and Liu, Qiuhai and Li, Jianbo and Yu, Zujun},
       journal={Journal of Industrial Information Integration},
       volume={51},
       pages={101068},
