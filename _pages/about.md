@@ -18,7 +18,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Chao He (何超),  I am currently a Full-time Faculty Member in the [School of Automation](https://accc.sau.edu.cn/) at [Shenyang Aerospace University](https://www.sau.edu.cn/). My research focuses on Safety, Detection and Control Technology. I have publisId 28 academic papers, including 5 first-author papers in CAS Top Tier 1 journals, 5 ESI Highly Cited Papers, and 3 ESI Hot Papers, with more than 1,300 citations on Google Scholar. I was awarded the National Scholarship for Doctoral Students (2024, 2025), Beijing Merit Student (2024), Outstanding Doctoral Dissertation, Beijing Jiaotong University (2026), Outstanding Graduate, Beijing Jiaotong University (2026), and selected into the First Batch of the Doctoral Program under the Young Talent Support Project of the China Association for Science and Technology (China Instrument and Control Society) (2024). I also received the Second Prize of National Commercial Science and Technology Progress Award (2020). I serves as a reviewer for 56 international journals and conferences, and is an Outstanding Reviewer for IEEE TIM, IEEE Access, and Measurement Science and Technology. I presides over one doctoral research project (the Fundamental Research Funds for the Central Universities) and participates in four research projects. Meanwhile, I participate in the operation of a WeChat official account named Frontiers of Measurement, Control and Operation & Maintenance for Advanced Mechatronic Systems ([《先进机电系统测控与运维前沿》](https://gitee.com/huantainn/pydct/blob/master/qrcode_for_gh_3012974a0e76_258.jpg)). 
+Chao He (何超),  I am currently a Full-time Faculty Member in the [School of Automation](https://accc.sau.edu.cn/) at [Shenyang Aerospace University](https://www.sau.edu.cn/). My research focuses on Safety, Detection and Control Technology. I have publisId 28 academic papers, including 5 first-author papers in CAS Top Tier 1 journals, 5 ESI Highly Cited Papers, and 3 ESI Hot Papers, with more than 1,300 citations on Google Scholar. I was awarded the National Scholarship for Doctoral Students (2024, 2025), Beijing Merit Student (2024), Outstanding Doctoral Dissertation, Beijing Jiaotong University (2026), Outstanding Graduate, Beijing Jiaotong University (2026), and selected into the First Batch of the Doctoral Program under the Young Talent Support Project of the China Association for Science and Technology (China Instrument and Control Society) (2024). I also received the Second Prize of National Commercial Science and Technology Progress Award (2020). I serves as a reviewer for 50+ international journals and conferences, and is an Outstanding Reviewer for IEEE TIM, IEEE Access, and Measurement Science and Technology. I presides over one doctoral research project (the Fundamental Research Funds for the Central Universities) and participates in four research projects. Meanwhile, I participate in the operation of a WeChat official account named Frontiers of Measurement, Control and Operation & Maintenance for Advanced Mechatronic Systems ([《先进机电系统测控与运维前沿》](https://gitee.com/huantainn/pydct/blob/master/qrcode_for_gh_3012974a0e76_258.jpg)). 
 
 Download Chinese Resume: [Link](https://liguge.github.io/assets/pdf/ChaoHE_CV_C.pdf)
 
@@ -231,7 +231,7 @@ Download Chinese Resume: [Link](https://liguge.github.io/assets/pdf/ChaoHE_CV_C.
       <summary class="paper-btn">BibTeX</summary>
       <pre>@article{he2024interpretable,
       title={Interpretable modulated differentiable STFT and physics-informed balanced spectrum metric for freight train wheelset bearing cross-machine transfer fault diagnosis under speed fluctuations},
-      author={He, Chao and Shi, Hongmei and Li, Ruixin and Li, Jianbo and Yu, Zujun},
+      author={He, Chao and Shi, Hongmei and Li, Ruixin and Li, Jianbo and ***},
       journal={Advanced Engineering Informatics},
       volume={62},
       pages={102568},
@@ -256,7 +256,7 @@ Download Chinese Resume: [Link](https://liguge.github.io/assets/pdf/ChaoHE_CV_C.
       <summary class="paper-btn">BibTeX</summary>
       <pre>@article{he2026prior,
       title={Prior knowledge-embedded first-layer interpretable paradigm for rail transit vehicle human-computer collaboration fault monitoring},
-      author={He, Chao and Shi, Hongmei and Liao, Jing-Xiao and Liu, Qiuhai and Li, Jianbo and Yu, Zujun},
+      author={He, Chao and Shi, Hongmei and Liao, Jing-Xiao and Liu, Qiuhai and Li, Jianbo and ***},
       journal={Journal of Industrial Information Integration},
       volume={51},
       pages={101068},
@@ -448,7 +448,7 @@ Download Chinese Resume: [Link](https://liguge.github.io/assets/pdf/ChaoHE_CV_C.
 - Student Member of China Instrument and Control Society
 - Student Member of the China Computer Federation
 - Technical Committee Member, IEEE_ICAIE 2025
-- Reviewer for 52 International Journals:
+- Reviewer for 54 International Journals:
   <div class="journal-list">
   <em>ACM TAAS</em>, <em>TITS</em>, <em>TSMCA</em>, <em>MSSP</em>, <em>ADVEI</em>,
   <em>KBS</em>, <em>ESWA</em>, <em>TII</em>, <em>TIM</em>, <em>EAAI</em>,
@@ -460,7 +460,7 @@ Download Chinese Resume: [Link](https://liguge.github.io/assets/pdf/ChaoHE_CV_C.
   <em>PR</em>, <em>SPL</em>, <em>Processes</em>, <em>J. Imaging</em>, <em>Entropy</em>,
   <em>Electronics</em>, <em>Sensors</em>, <em>MAC</em>, <em>PLOS one</em>, <em>DIOT</em>,
   <em>ALGAL</em>, <em>Machines</em>, <em>IJAV</em>, <em>JoVE</em>, <em>IFS</em>,
-  <em>FIM</em>, <em>CMC</em>
+  <em>FIM</em>, <em>CMC</em>, <em>Aerospace</em>, <em>AIE</em>
 
   </div>
 - Reviewer for 5 Academic Conferences:
@@ -488,5 +488,5 @@ Download Chinese Resume: [Link](https://liguge.github.io/assets/pdf/ChaoHE_CV_C.
 9. Liao J X, **He C**, Li J, et al. Heterogeneous Neural Blind Deconvolution: A Signal ProcessingEmpowered Foundation Feature Extractor for Bearing Fault Diagnosis[J]. Neural Networks, 2026, 203: 109143. <span style="color: red;">[CAS Tier 2], [CCF-B]</span>
 10. Liu B, Wang Y, Yan C F, **He C**, et al. PIDUQ: an interpretable physics-informed distribution uncertainty quantification network for unsupervised cross-domain fault diagnosis of rolling bearings[J]. Mechanical Systems and Signal Processing, 2026, 258: 114695. <span style="color: red;">[CAS Tier 1]</span>
 11. Yu Y, Qian Q, Wu F, **He C**, et al. A novel power converters open-circuit fault diagnosis method with adaptive complex causal transformer[J]. IEEE Transactions on Transportation Electrification, 2026. <span style="color: red;">[CAS Tier 1]</span>
-12. 史红梅; 余祖俊; 李建钹; 朱力强; **何超**; 郭保青; 许西宁; 邱霁. 列车牵引电机轴承状态检测跨设备迁移诊断方法及系统:202410105466. 1[P]. 2026-06-23.
+12. 史红梅; ***; 李建钹; 朱力强; **何超**; 郭保青; 许西宁; 邱霁. 列车牵引电机轴承状态检测跨设备迁移诊断方法及系统:202410105466. 1[P]. 2026-06-23.
 13. Li R, Shi H, **He C**, et al. A Discriminative Band-Feature Enhanced Empirical Wavelet Network for IIoT-Enabled Single-Domain Generalization Anomaly Detection of Heavy-Haul Freight Train Wheelsets. IEEE Internet of Things Journal, 2026. <span style="color: red;">[CAS Tier 2]</span>
