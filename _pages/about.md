@@ -360,6 +360,14 @@ Download Chinese Resume: [Link](https://liguge.github.io/assets/pdf/ChaoHE_CV_C.
   <div class='timeline-item'>
     <div class='timeline-time'>2026</div>
     <div class='timeline-content'>
+      Young Science and Technology Talent Cultivation Program of the China Instrument and Control Society‌<br>
+      China Instrument and Control Society
+    </div>
+  </div>
+
+  <div class='timeline-item'>
+    <div class='timeline-time'>2026</div>
+    <div class='timeline-content'>
       Outstanding Doctoral Dissertation<br>
       Beijing Jiaotong University
     </div>
@@ -444,6 +452,7 @@ Download Chinese Resume: [Link](https://liguge.github.io/assets/pdf/ChaoHE_CV_C.
 
 # :school: Social Affiliations<span class="anchor" id="-social-affiliations"></span>
 
+- Guest Editor of ASIM 2026
 - Technical Committee Member, IEEE_ICAIE 2026
 - Student Member of China Instrument and Control Society
 - Student Member of the China Computer Federation
